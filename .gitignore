@@ -1,0 +1,7 @@
+__pycache__/
+*.pyc
+.env
+.aws/
+evidence/
+deployment-state.json
+*.zip
