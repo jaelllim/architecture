@@ -1,0 +1,11 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>ERICA Campus Guide</title><link rel="stylesheet" href="/style.css"><script src="/app.js" defer></script></head>
+<body><header><a href="/" class="brand">ERICA <span>CAMPUS GUIDE</span></a><span class="pill">3주차 MVP</span></header>
+<main><section class="intro"><p class="eyebrow">공식 자료로 찾는 학교생활 안내</p><h1>궁금한 학교 소식,<br>근거와 함께 확인하세요.</h1><p>장학금, 학사 제도, 교내 대회에 대해 물어보세요.<br>등록된 공식 자료를 바탕으로 답변과 신청 준비 사항을 안내합니다.</p></section>
+<section class="workspace"><form id="question-form"><h2>무엇이 궁금한가요?</h2><label for="category">분야</label><select id="category"><option>전체</option><option>장학</option><option>학사</option><option>대회</option></select>
+<label for="question">질문</label><textarea id="question" required minlength="2" maxlength="1000" placeholder="예: 미래설계 장학금은 어떤 학생이 신청할 수 있나요?"></textarea>
+<div class="examples"><button type="button" data-category="장학" data-question="미래설계 SDP 장학금의 신청 대상은 누구인가요?">장학금 신청 대상</button><button type="button" data-category="학사" data-question="일반 휴학 신청 절차는 어떻게 되나요?">휴학 신청 절차</button><button type="button" data-category="대회" data-question="SW ICT AI 종합학술대회의 제출물은 무엇인가요?">대회 준비 사항</button></div>
+<label for="conditions">내 조건 <span class="optional">선택</span></label><input id="conditions" maxlength="300" placeholder="예: 데이터인텔리전스전공, 2학년, 2026학년도"><p class="hint">이름·학번·연락처 등 개인정보는 입력하지 마세요.</p>
+<button id="submit" type="submit">공식 자료로 답변 찾기 <span>→</span></button><p id="connection" class="hint" role="status">연결 상태를 확인하고 있어요.</p></form>
+<section class="result" aria-live="polite"><p class="eyebrow">답변과 준비 체크리스트</p><h2 id="result-title">질문을 입력해 주세요</h2><p id="answer">찾은 근거와 원문 링크를 함께 보여드려요. 자료에 없는 내용은 확인이 필요하다고 안내합니다.</p><div id="questions"></div><div id="checklist"></div><div id="sources"></div></section></section>
+<section class="library"><h2>참고하는 공식 자료</h2><p>지난 공지는 당시 안내를 확인하는 용도입니다. 현재 신청 가능 여부는 최신 원문을 확인해 주세요.</p><div id="documents"></div></section><footer>학교의 공식 상담·선발·승인 결과를 대신하지 않습니다.</footer></main></body></html>

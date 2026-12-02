@@ -1,0 +1,13 @@
+.git/
+.github/
+.env
+.env.*
+.azure/
+.venv*/
+evidence/
+local.settings.json
+tests/
+docs/
+scripts/
+__pycache__/
+*.pyc

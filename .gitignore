@@ -5,3 +5,7 @@ __pycache__/
 evidence/
 deployment-state.json
 *.zip
+.venv*/
+local.settings.json
+.azure/
+*.log
